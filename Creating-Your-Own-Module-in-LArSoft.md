@@ -1,4 +1,4 @@
-The place to put your module is usually in a location such as srcs/<experimentcode>/<experimentcode>/<yourmodulefolder>/
+The place to put your module is usually in a location such as `srcs/<experimentcode>/<experimentcode>/<yourmodulefolder>/`
 
 You can create your module in this folder using the command:
  
