@@ -4,13 +4,13 @@ The objective is to replace `/pnfs/` in the file name by
 
  `xroot://fndca1.fnal.gov:1094/pnfs/fnal.gov/usr/`
 
-We can do this by running the command:
+We can do this by running the command in the terminal:
 
-`sed -i 's#/pnfs/#xroot://fndca1.fnal.gov:1094/pnfs/fnal.gov/usr/#' <file name>`
+`sed -i 's#/pnfs/#xroot://fndca1.fnal.gov:1094/pnfs/fnal.gov/usr/#' /path/to/file/<file name>`
 
 Or to replace the entire folder:
 
-`sed -i 's#/pnfs/#xroot://fndca1.fnal.gov:1094/pnfs/fnal.gov/usr/#' <foldername>/*`
+`sed -i 's#/pnfs/#xroot://fndca1.fnal.gov:1094/pnfs/fnal.gov/usr/#' /path/to/folder/<foldername>/*`
 
 In order to run over these files, you will need to generate a certificate by the commands:
 `kdestroy -A; /usr/bin/kinit -Af -l 24h <username>@FNAL.GOV` // Generate Kerberos ticket
