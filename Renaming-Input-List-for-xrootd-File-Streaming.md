@@ -15,12 +15,15 @@ Or to replace the entire folder:
 In order to run over these files, you will need to generate a certificate by the commands:
 
 // Generate Kerberos ticket
+
 `kdestroy -A; /usr/bin/kinit -Af -l 24h <username>@FNAL.GOV` 
 
 // Generate the certificate
+
 `kx509` 
  
 // Create a "proxy" from the certificate
+
 `voms-proxy-init -noregen -voms fermilab:/fermilab/uboone/Role=Analysis;`
 
 You can then run over the file list by:
