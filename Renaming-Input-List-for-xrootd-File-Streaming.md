@@ -14,7 +14,9 @@ Or to replace the entire folder:
 
 In order to run over these files, you will need to generate a certificate by the commands:
 `kdestroy -A; /usr/bin/kinit -Af -l 24h <username>@FNAL.GOV` // generate kerberos ticket
+
 `kx509`
+
 `voms-proxy-init -noregen -voms fermilab:/fermilab/uboone/Role=Analysis;`
 
 You can then run over the file list by:
