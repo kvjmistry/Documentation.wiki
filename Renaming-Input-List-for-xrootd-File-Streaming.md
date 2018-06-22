@@ -1,6 +1,8 @@
 This tutorial will show you how to rename a filelist for xrootd streaming. 
 
-The objective is to replace `/pnfs/` in the file name by `xroot://fndca1.fnal.gov:1094/pnfs/fnal.gov/usr/`
+The objective is to replace `/pnfs/` in the file name by
+
+ `xroot://fndca1.fnal.gov:1094/pnfs/fnal.gov/usr/`
 
 We can do this by running the command:
 
