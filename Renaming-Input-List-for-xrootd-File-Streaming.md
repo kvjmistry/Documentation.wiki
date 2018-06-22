@@ -14,9 +14,7 @@ Or to replace the entire folder:
 
 In order to run over these files, you will need to generate a certificate by the commands:
 
-// Generate Kerberos ticket
-
-`kdestroy -A; /usr/bin/kinit -Af -l 24h <username>@FNAL.GOV` 
+// Generate Kerberos ticket <br /> `kdestroy -A; /usr/bin/kinit -Af -l 24h <username>@FNAL.GOV` 
 
 // Generate the certificate
 
