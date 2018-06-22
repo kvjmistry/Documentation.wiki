@@ -13,11 +13,15 @@ Or to replace the entire folder:
 `sed -i 's#/pnfs/#xroot://fndca1.fnal.gov:1094/pnfs/fnal.gov/usr/#' /path/to/folder/<foldername>/*`
 
 In order to run over these files, you will need to generate a certificate by the commands:
-`kdestroy -A; /usr/bin/kinit -Af -l 24h <username>@FNAL.GOV` // Generate Kerberos ticket
 
-`kx509` // Generate the certificate
+// Generate Kerberos ticket
+`kdestroy -A; /usr/bin/kinit -Af -l 24h <username>@FNAL.GOV` 
 
-`voms-proxy-init -noregen -voms fermilab:/fermilab/uboone/Role=Analysis;` // Create a "proxy" from the certificate
+// Generate the certificate
+`kx509` 
+ 
+// Create a "proxy" from the certificate
+`voms-proxy-init -noregen -voms fermilab:/fermilab/uboone/Role=Analysis;`
 
 You can then run over the file list by:
 `lar -c <fhiclfile>.fcl -S /path/to/file/list`
