@@ -17,9 +17,9 @@ I have actually written a setup script which will build larsoft for either uboon
 `ups list -aK+ <product_name>`
 
 **Check that files are staged on disk, tape or both**  
-<file directory>/".(get)(<filename.root>)(locality)"
-`ONLINE` means it's on disk  
-`NEARLINE` means it's on tape . 
+`<file directory>/".(get)(<filename.root>)(locality)"`  
+`ONLINE` means it's on disk   
+`NEARLINE` means it's on tape  
 `ONLINE and NEARLINE` means it's on both.  
 
 
