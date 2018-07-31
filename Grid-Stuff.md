@@ -1,7 +1,9 @@
-Most of this info has been taken from the  on the [Tutorial for Analyzers and using the Grid](https://redmine.fnal.gov/redmine/projects/uboonecode/wiki/Tutorial_for_Analyzers_and_Using_the_Gird) uboone Redmine wiki.
+Most of this info has been taken from the on the [Tutorial for Analyzers and using the Grid](https://redmine.fnal.gov/redmine/projects/uboonecode/wiki/Tutorial_for_Analyzers_and_Using_the_Gird) uboone Redmine wiki.
 
 Get a summary of the definition
 `samweb list-files --summary defname:prod_blah_blah_blah`
+
+Note: you might need to add after this the command `with availability physical` to see if the files are actually stored somewhere and are not just there for bookkeeping.
 
 ```
 File count:    33
