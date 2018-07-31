@@ -2,9 +2,7 @@ This page contains a place for useful commands in LArsoft.
 
 # LArSoft and ROOT
 **Building LArSoft**  
-The usual way to build for the first time larsoft is to run this command in the build directory: `mrb i -j8`. On subsequent builds run the command `Make install -j8` which will avoid running the CMake files and it will be a little quicker. 
-
-The full set of commands needed ... Update
+I have actually written a setup script which will build larsoft for either uboonecode,sbndcode, or lariatsoft. You can find the code [here](https://github.com/kvjmistry/BashScripts/blob/master/Setup_Scripts/build_larsoft.sh). This script will build larsoft after running the command `source build_larsoft.sh uboonecode v06_26_01_13 e10` and will then create a setup script which you can source everytime you log back in.  
 
 **Cloning repositories such as larsim larreco etc**  
 `mrb g -t LARSOFT_SUITE_v06_79_00 larsim`
