@@ -1,5 +1,7 @@
 Most of this info has been taken from the on the [Tutorial for Analyzers and using the Grid](https://redmine.fnal.gov/redmine/projects/uboonecode/wiki/Tutorial_for_Analyzers_and_Using_the_Gird) uboone Redmine wiki.
 
+# SAMWEB and XML 
+
 Get a summary of the definition
 `samweb list-files --summary defname:prod_blah_blah_blah`
 
@@ -23,3 +25,12 @@ We should tune our jobs such that the `File count` as above is equal to `<numjob
 If `<maxfilesperjob>` is not specified, then SAM will try and evenly distribute tthe files across num jobs. 
 
 `<numevents>` is the maximum number of events to process in a given job. 
+
+# Making a Tarball
+`make_tar_sbnd.sh -d <dir OF LOCAL PRODUCTS to make tar of> <uboone_version>.tar`
+
+Notes on getting it to work?
+* Add the edited fcl file to the Larsoft srcs dir and then build it to Larsoft.
+* Make sure .tar file is not made in /uboone/app area or you will get into trouble! Place in the resilient if on uboone or on persistent else. 
+* In xml file in larsoft category <local>/pnfs/…. .tar<\local>
+* Command lar not found error… due to a version of larsoft specified being depreciated. See what larsoft versions are available...
