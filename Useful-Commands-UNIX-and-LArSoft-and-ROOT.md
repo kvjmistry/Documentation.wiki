@@ -26,14 +26,15 @@ In Begin Job:
 legend = tfs->make<TLegend>(0.55,0.65,0.76,0.82);
 legend->AddEntry(hLeftFVCosmic,"Left FV Cosmic","f");
 ```
-In End Job
+In End Job:
 * Set Fill Colour
 `hist->SetFillColor(kTeal);` 
 
 # Unix
-** Printing the path in a nice way **
+**Printing the path in a nice way**
 `printenv PATH | tr : \\n`
 
 **Kill a process**
-`ps aux | grep <process name>`
+`ps aux | grep <process name/username>`
+
 `kill -9 <number of the service>`
