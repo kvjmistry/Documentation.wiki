@@ -34,3 +34,12 @@ Notes on getting it to work?
 * Make sure .tar file is not made in /uboone/app area or you will get into trouble! Place in the resilient if on uboone or on persistent else. 
 * In xml file in larsoft category <local>/pnfs/…. .tar<\local>
 * Command lar not found error… due to a version of larsoft specified being depreciated. See what larsoft versions are available...
+
+# Useful Commands
+* Combine a .root file list to one file
+`hadd outputname.root @file.list`
+* Destroy a proxy if initialized too many times
+`voms-proxy-destroy`
+
+# Troubleshooting
+* If using uboonecode, make sure the most recent version of larbatch is setup. You should add the setup larbatch command to your setup larsoft script. 
