@@ -27,7 +27,7 @@ If `<maxfilesperjob>` is not specified, then SAM will try and evenly distribute 
 `<numevents>` is the maximum number of events to process in a given job. 
 
 # Making a Tarball
-`make_tar_sbnd.sh -d <dir OF LOCAL PRODUCTS to make tar of> <uboone_version>.tar`
+`make_tar_<experiment>.sh -d <dir OF LOCAL PRODUCTS to make tar of> <name_of_tar>.tar`
 
 Notes on getting it to work?
 * Add the edited fcl file to the Larsoft srcs dir and then build it to Larsoft.
