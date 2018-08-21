@@ -10,7 +10,12 @@ samweb prestage-dataset --defname="<your_dataset_name_here>"
 ```
 
 You can see a summary of how many files and events make up a data set by running:  
-`samweb list-files --summary defname:prod_extbnb_swizzle_inclusive_tutorial`  
+`samweb list-files --summary defname:prod_extbnb_swizzle_inclusive_tutorial`
+
+Locate a file on pnfs:  
+`samweb locate-file <filename>`  
+
+  
 
 See what parameters make up a definintion by:  
 `samweb describe-definition prod_extbnb_swizzle_inclusive_tutorial`  
