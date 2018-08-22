@@ -22,6 +22,8 @@ I have actually written a setup script which will build larsoft for either uboon
 `NEARLINE` means it's on tape  
 `ONLINE and NEARLINE` means it's on both.  
 
+**Clone larsim/larevt** 
+`mrb g -t LARSOFT_SUITE_v06_79_00 larsim`   
 
 **Histogram Commands**   
 In Begin Job:
