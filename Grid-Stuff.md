@@ -35,6 +35,19 @@ Notes on getting it to work?
 * In xml file in larsoft category <local>/pnfs/…. .tar<\local>
 * Command lar not found error… due to a version of larsoft specified being depreciated. See what larsoft versions are available...
 
+# Project.py
+```
+project.py --xml <xmlfile.xml>--stage gen --makeup // submits a with the files that fails 
+
+jobsub_q --user=kmistry //check job submission
+
+jobsub_fetchlog -J 6855614.0@fifebatch2.fnal.gov  //look for why job failed if no info
+
+jobsub_rm --jobid=3192684.1@jobsub01.fnal.gov // remove a job which has held 
+
+```
+
+
 # Useful Commands
 * Combine a .root file list to one file
 `hadd outputname.root @file.list`
