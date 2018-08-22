@@ -8,3 +8,6 @@ Check that files are staged on disk, tape or both
 `ONLINE` means it's on disk  
 `NEARLINE` means it's on tape  
 `ONLINE and NEARLINE` means it's on both.  
+
+# CMake Errors  
+Don't ever put an underscore in the file directory name of module otherwise will break the CMake build. 
