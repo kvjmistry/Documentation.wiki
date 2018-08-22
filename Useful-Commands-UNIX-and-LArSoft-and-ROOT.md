@@ -41,3 +41,10 @@ In End Job:
 `ps aux | grep <process name/username>`
 
 `kill -9 <number of the service>`
+
+** Searching for files
+Look recursively in all file directories for target string  
+` grep -ri <string>`  
+ 
+Look for file names in all sub file directories target string  
+` find . -name "*string*" -print`   
