@@ -27,8 +27,8 @@ If `<maxfilesperjob>` is not specified, then SAM will try and evenly distribute 
 `<numevents>` is the maximum number of events to process in a given job. 
 
 **jobsub specifiers**  
-`<memory>500</memory>`  
-`<disk>500Mb</disk>`  
+`<memory>500</memory>`  // in MB
+`<disk>500MB</disk>`  
 `<jobsub>--expected-lifetime=short</jobsub>` // short = 3h  
 
 
