@@ -52,7 +52,10 @@ jobsub_fetchlog -J 6855614.0@fifebatch2.fnal.gov  //look for why job failed if n
 jobsub_rm --jobid=3192684.1@jobsub01.fnal.gov // remove a job which has held 
 
 ```
-
+**Sending a file that needs to be read in to the grid**  
+Add this to the jobsub catagory:   
+`<jobsub> -f <pathtofileonpnfs>/filename.txt --expected-lifetime=short</jobsub>`  
+in the fhicl where it is read in, just put the file name as input. The --expected lifetime is just showing how you can additionally add more inputs to the jobsub catagory.
 
 # Useful Commands
 * Combine a .root file list to one file
