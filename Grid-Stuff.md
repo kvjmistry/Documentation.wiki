@@ -65,3 +65,6 @@ in the fhicl where it is read in, just put the file name as input. The --expecte
 
 # Troubleshooting
 * If using uboonecode, make sure the most recent version of larbatch is setup. You should add the setup larbatch command to your setup larsoft script. 
+
+*  `XrdClientMessage::ReadRaw: Failed to read header (8 bytes)` errors usually indicate that the worker node is having trouble reading an input file. It retries a certain number of times and then gives up.
+
