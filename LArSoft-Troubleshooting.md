@@ -9,6 +9,28 @@ Check that files are staged on disk, tape or both
 `NEARLINE` means it's on tape  
 `ONLINE and NEARLINE` means it's on both.  
 
+**Sumdata problem**
+```
+%MSG-s ArtException:  RootOutput:out@EndJob 24-Aug-2018 06:10:22 CDT  BeforeEvents
+cet::exception caught in art
+---- ProductCannotBeAggregated BEGIN
+  Products of type "sumdata::RunData" cannot be aggregated.
+  Please contact artists@fnal.gov.
+  cet::exception caught in EventProcessor and rethrown
+---- ProductCannotBeAggregated END
+%MSG
+Art has completed and will exit with status 65.
+```
+
+The easiest fix to this is is to add:  
+```source:
+{
+  module_type: RootInput
+  inputCommands: [ "keep *", "drop sumdata::RunData_*_*_*" ]
+}```  
+To you fhicl file. There is an alternative workaround [being discussed here.](https://cdcvs.fnal.gov/redmine/issues/18943) 
+
+
 # CMake Errors  
 Don't ever put an underscore in the file directory name of module otherwise will break the CMake build. 
 
