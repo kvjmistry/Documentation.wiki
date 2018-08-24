@@ -27,7 +27,8 @@ The easiest fix to this is is to add:
 {
   module_type: RootInput
   inputCommands: [ "keep *", "drop sumdata::RunData_*_*_*" ]
-}```  
+}
+```  
 To you fhicl file. There is an alternative workaround [being discussed here.](https://cdcvs.fnal.gov/redmine/issues/18943) 
 
 
