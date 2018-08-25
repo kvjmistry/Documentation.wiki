@@ -7,6 +7,9 @@ I have actually written a setup script which will build larsoft for either uboon
 **Cloning repositories such as larsim larreco etc**  
 `mrb g -t LARSOFT_SUITE_v06_79_00 larsim`
 
+**Find a fhicl file or module**  
+`Find-fhicl.sh <search name>`  
+
 **Looking at all the parameters in a fcl file**  
 `fhicl-dump [-a] <the fcl file in question>`
 
