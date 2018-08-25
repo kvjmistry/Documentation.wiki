@@ -23,7 +23,8 @@ Art has completed and will exit with status 65.
 ```
 
 The easiest fix to this is is to add:  
-```source:
+```  
+source:
 {
   module_type: RootInput
   inputCommands: [ "keep *", "drop sumdata::RunData_*_*_*" ]
