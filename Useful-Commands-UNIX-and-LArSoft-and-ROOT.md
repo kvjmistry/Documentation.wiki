@@ -24,6 +24,7 @@ I have actually written a setup script which will build larsoft for either uboon
 
 **Clone larsim/larevt** 
 `mrb g -t LARSOFT_SUITE_v06_79_00 larsim`   
+NOTE: if this gives a package conflict problem, [see this link. ](https://github.com/kvjmistry/Documentation/wiki/LArSoft-Troubleshooting)
 
 **Histogram Commands**   
 In Begin Job:
