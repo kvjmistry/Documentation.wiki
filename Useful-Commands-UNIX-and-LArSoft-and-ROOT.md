@@ -48,6 +48,9 @@ In End Job:
 
 `kill -9 <number of the service>`
 
+**Send an email when process finished**  
+`command; echo "Script has finished" | mail -s "Finished running  Version!" krishan.mistry@manchester.ac.uk;`  
+
 ** Searching for files
 Look recursively in all file directories for target string  
 ` grep -ri <string>`  
