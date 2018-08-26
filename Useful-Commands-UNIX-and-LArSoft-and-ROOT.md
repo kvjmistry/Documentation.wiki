@@ -8,7 +8,10 @@ I have actually written a setup script which will build larsoft for either uboon
 `mrb g -t LARSOFT_SUITE_v06_79_00 larsim`
 
 **Find a fhicl file or module**  
-`Find-fhicl.sh <search name>`  
+`Find_fhicl.sh <search name>`  
+
+**I have no idea what this does but it looks useful**  
+`fhicl-expand <fhicl file in question>`
 
 **Looking at all the parameters in a fcl file**  
 `fhicl-dump [-a] <the fcl file in question>`
@@ -51,9 +54,9 @@ In End Job:
 **Send an email when process finished**  
 `command; echo "Script has finished" | mail -s "Finished running  Version!" krishan.mistry@manchester.ac.uk;`  
 
-** Searching for files
+**Searching for files**  
 Look recursively in all file directories for target string  
 ` grep -ri <string>`  
  
-Look for file names in all sub file directories target string  
+**Look for file names in all sub file directories target string**  
 ` find . -name "*string*" -print`   
