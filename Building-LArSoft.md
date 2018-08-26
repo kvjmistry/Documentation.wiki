@@ -2,8 +2,8 @@ I have created a script to do this for you!
 Just run the script by in the folder you want to build:  
 `source build_larsoft.sh <code> <version> <qualifier>`  
 Where `<code>` is either uboonecode, sbndcode, lariatsoft.  
-<version> is something like v06_26_01_13  
-<qualifier> is something like e10  
+`<version>` is something like v06_26_01_13  
+`<qualifier>` is something like e10  
 
 The code will create a setup script in the directory too, so whenever you log back in, just do `source setup*` to set up your environment. 
 
