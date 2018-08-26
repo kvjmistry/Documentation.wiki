@@ -10,7 +10,7 @@ I have actually written a setup script which will build larsoft for either uboon
 **Find a fhicl file or module**  
 `find_fhicl.sh <fhicl file name name>`  
 
-**cat contents of a fhicl file**  
+**cat contents of a fhicl file (not in current dir but in fcl path)**  
 `fhicl-expand <fhicl file in question>`
 
 **Looking at all the parameters in a fcl file**  
