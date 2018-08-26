@@ -8,9 +8,9 @@ I have actually written a setup script which will build larsoft for either uboon
 `mrb g -t LARSOFT_SUITE_v06_79_00 larsim`
 
 **Find a fhicl file or module**  
-`Find_fhicl.sh <search name>`  
+`find_fhicl.sh <fhicl file name name>`  
 
-**I have no idea what this does but it looks useful**  
+**cat contents of a fhicl file**  
 `fhicl-expand <fhicl file in question>`
 
 **Looking at all the parameters in a fcl file**  
