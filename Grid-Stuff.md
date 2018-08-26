@@ -31,6 +31,8 @@ If `<maxfilesperjob>` is not specified, then SAM will try and evenly distribute 
 `<disk>500MB</disk>`  
 `<jobsub>--expected-lifetime=short</jobsub>` // short = 3h  
 
+**Makeup specifier to project.py**  
+You may find that sometimes you estimate the memory of a job wrong and say 13/2000 jobs get held due to runtime or memory etc. When these jobs get held, remove them from the nodes using `jobsub_rm --jobid=jobid` and when the other jobs have finished you can then edit the xml file with the new job parameters such as giving more memory and then run `project.py --xml file.xml --stage yourstage --makeup`. This will then launch a job of the failed and unprocessed files in your definition. Make sure you change the number of jobs to match the number of files in the failed list, so 13 in this case. Otherwise you willl lauch 2k jobs to run over 13 files!    
 
 # Making a Tarball
 `make_tar_<experiment>.sh -d <dir OF LOCAL PRODUCTS to make tar of> <name_of_tar>.tar`
