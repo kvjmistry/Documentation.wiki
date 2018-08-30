@@ -42,6 +42,11 @@ In End Job:
 * Set Fill Colour
 `hist->SetFillColor(kTeal);` 
 
+**Access the name of a file the art analyser is using**  
+`art::EDAnalyzer::respondToOpenInputFile`
+[See this link for the documentation.](http://nusoft.fnal.gov/larsoft/doxsvn/html/classart_1_1EDAnalyzer.html#af6293da0a2ee0b505a1856078a717a72)
+You can use like beginSubRun etc. 
+
 # Unix
 **Printing the path in a nice way**  
 `printenv PATH | tr : \\n`
