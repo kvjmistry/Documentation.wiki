@@ -42,7 +42,7 @@ In End Job:
 * Set Fill Colour
 `hist->SetFillColor(kTeal);` 
 
-**Combine multiple ROOT files to one** 
+**Combine multiple ROOT files to one**  
 `hadd output.root @infilelist.txt`    
 
 **Access the name of a file the art analyser is using**  
