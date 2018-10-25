@@ -70,3 +70,10 @@ in the fhicl where it is read in, just put the file name as input. The --expecte
 
 *  `XrdClientMessage::ReadRaw: Failed to read header (8 bytes)` errors usually indicate that the worker node is having trouble reading an input file. It retries a certain number of times and then gives up.
 
+* The service desk has said to try putting this into the project.py file:  
+`export XRD_CONNECTIONRETRY=32`  
+`export XRD_REDIRECTLIMIT=255`  
+`export XRD_REQUESTTIMEOUT=3600`    
+
+These can be implemented in the xml file by putting in the jobsub field:  
+`-e XRD_CONNECTIONRETRY=32`
