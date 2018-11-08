@@ -67,4 +67,12 @@ Look recursively in all file directories for target string
 ` grep -ri <string>`  
  
 **Look for file names in all sub file directories target string**  
-` find . -name "*string*" -print`   
+` find . -name "*string*" -print` 
+
+Some useful ttree comands   
+```  
+EventTree->Draw("TruthEnergyDeposit:TruthZPos","event==3","colz”); // Plots colz version of energy profile 
+EventTree->Draw("TruthZPos","event==9","E7”); // plots shape of energy profile 
+EventTree->Draw("TruthZPos", "event < 5”); // Energy Profile shape for said number of events // As above but applies a cut to the events
+EventTree->Draw("TruthXPos", "event == 5");
+```    
