@@ -19,6 +19,9 @@ I have actually written a setup script which will build larsoft for either uboon
 **See what products have been setup**  
 `ups active`
 
+**See the dependency of products**  
+`ups depend <productname>`
+
 **Check availability of a product over ups**  
 `ups list -aK+ <product_name>`
 
