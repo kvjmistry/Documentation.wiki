@@ -79,3 +79,11 @@ EventTree->Draw("TruthZPos","event==9","E7”); // plots shape of energy profile
 EventTree->Draw("TruthZPos", "event < 5”); // Energy Profile shape for said number of events // As above but applies a cut to the events
 EventTree->Draw("TruthXPos", "event == 5");
 ```    
+
+**Useful Commands for executing**  
+```
+A; B    # Run A and then B, regardless of success of A
+A && B  # Run B if and only if A succeeded
+A || B  # Run B if and only if A failed
+A &     # Run A in background.
+```
