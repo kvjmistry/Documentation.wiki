@@ -87,3 +87,5 @@ A && B  # Run B if and only if A succeeded
 A || B  # Run B if and only if A failed
 A &     # Run A in background.
 ```
+**Command to replace newlines with a space**  
+`sed ':a;N;$!ba;s/\n/ /g' inlist.txt`  
