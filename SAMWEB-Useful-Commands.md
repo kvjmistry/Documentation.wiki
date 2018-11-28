@@ -18,6 +18,10 @@ Locate a file on pnfs:
 Get a summary of the SAM project created:  
 `samweb project-summary <SAM project name>`  
 
+List the available sam dimensions that can be queried:  
+`samweb list-files --help-dimensions`
+
+
 See what parameters make up a definintion by:  
 `samweb describe-definition prod_extbnb_swizzle_inclusive_tutorial`  
 
