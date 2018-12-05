@@ -103,3 +103,8 @@ in the fhicl where it is read in, just put the file name as input. The --expecte
 
 These can be implemented in the xml file by putting in the jobsub field:  
 `-e XRD_CONNECTIONRETRY=32`
+
+* Exit status 137 on the Grid:  
+HERB: The exit status of 137=128+9 indicates that your job was killed (kill -9), presumably by the batch system. This likely means that your job exceeded some resource you specified (time/memory/disk). The most likely culprit is memory if you know that your job didn't run for a long time. Try requesting more memory.
+
+
