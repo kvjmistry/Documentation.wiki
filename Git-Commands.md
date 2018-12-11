@@ -13,7 +13,7 @@
           local = magenta
           remote = green
 [color "diff"]
-          meta = yellow bold
+          meta = white bold
           frag = magenta bold
           old = red bold
           new = green bold
