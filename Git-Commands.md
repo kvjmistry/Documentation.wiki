@@ -15,3 +15,6 @@
   pager = true
 
 ```  
+
+and or add this command in:
+`git config --global color.ui auto`
