@@ -7,13 +7,18 @@
 **If no coloured git commands add this into the ./.git/.config file**  
 ```   
 [color]
-  diff = auto
-  status = auto
-  branch = auto
-  interactive = auto
-  ui = true
-  pager = true
+          ui = auto
+[color "branch"]
+          current = yellow reverse
+          local = magenta
+          remote = green
+[color "diff"]
+          meta = yellow bold
+          frag = magenta bold
+          old = red bold
+          new = green bold
+[color "status"]
+          added = magenta
+          changed = green
+          untracked = cyan
 ```  
-
-and or add this command in:
-`git config --global color.ui auto`
