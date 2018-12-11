@@ -13,7 +13,6 @@
   interactive = auto
   ui = true
   pager = true
-
 ```  
 
 and or add this command in:
