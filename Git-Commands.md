@@ -22,3 +22,6 @@
           changed = green
           untracked = cyan
 ```  
+
+**Creating a new branch** 
+`git checkout -b <Branch Name>`
