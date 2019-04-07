@@ -7,7 +7,7 @@ Useful SAM commands
 ```  
 samweb list-files "defname: <query>"  
 samweb count-files "defname: <query>"  
-samweb prestage-dataset --defname="<your_dataset_name_here>"  --paralell <number of cores>
+samweb prestage-dataset --defname="<your_dataset_name_here>"  --parallel <number of cores>
 ```
 
 You can see a summary of how many files and events make up a data set by running:  
