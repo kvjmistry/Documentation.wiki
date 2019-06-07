@@ -5,7 +5,8 @@ This page contains a place for useful commands in LArsoft.
 I have actually written a setup script which will build larsoft for either uboonecode,sbndcode, or lariatsoft. You can find the code [here](https://github.com/kvjmistry/BashScripts/blob/master/Setup_Scripts/build_larsoft.sh). This script will build larsoft after running the command `source build_larsoft.sh uboonecode v06_26_01_13 e10` and will then create a setup script which you can source everytime you log back in.  
 
 **Cloning repositories such as larsim larreco etc**  
-`mrb g -t LARSOFT_SUITE_v06_79_00 larsim`
+`mrb g -t LARSOFT_SUITE_v06_79_00 larsim`  
+`mrb g -t UBOONE_SUITE_v08_00_0014 ubsomething`  
 
 **Find a fhicl file or module**  
 `find_fhicl.sh <fhicl file name name>`  
